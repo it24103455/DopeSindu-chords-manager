@@ -1,5 +1,5 @@
 -- =====================================================================
--- VIBES BAND MANAGER - Supabase schema (Phase 1)
+-- DOPESINDU CHORDS MANAGER - Supabase schema (Phase 1)
 -- Run once: Supabase Dashboard -> SQL Editor -> New query -> paste -> Run
 -- =====================================================================
 
@@ -55,9 +55,9 @@ end $$;
 -- ---------- 2. PUBLIC WEBSITE CONTENT (admin-managed) ----------------
 create table public.band_profile (          -- always exactly one row
   id            int primary key default 1 check (id = 1),
-  name          text not null default 'Vibes',
+  name          text not null default 'DopeSindu',
   tagline       text default 'Live music that moves the room',
-  intro         text default 'Replace this with a short introduction about Vibes.',
+  intro         text default 'A shared workspace for DopeSindu songs, chords, lyrics and live performances.',
   logo_url      text,
   hero_image_url text,
   email         text,
