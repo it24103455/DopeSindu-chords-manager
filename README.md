@@ -1,2 +1,2 @@
-# DopeSindu-chords-manager
-Chords manager for dope sindu
+# vibes-band-manager
+vibes band managing app to mange lyrics and chord realtime accross member and audience
