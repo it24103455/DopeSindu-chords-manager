@@ -1,60 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #000000;
-  --color-panel: #080808;
-  --color-raised: #111111;
-  --color-line: #242424;
-  --color-mute: #a6a6ad;
-  --color-stage: #b3263e;
+  --color-ink: #0b0d12;
+  --color-panel: #121620;
+  --color-raised: #1b202c;
+  --color-line: #2b303b;
+  --color-mute: #9ba2af;
+  --color-stage: #e8e9ed;
   --font-display: "Sora", "Noto Sans Sinhala", sans-serif;
   --font-sans: "DM Sans", "Noto Sans Sinhala", sans-serif;
 }
 
+:root { color-scheme: dark; background: #0b0d12; }
 html, body, #root { min-height: 100%; }
-html { background: #000000; color-scheme: dark; scroll-behavior: smooth; }
+html { background: #0b0d12; color-scheme: dark; scroll-behavior: smooth; }
 body {
-  background-color: #000000;
-  background-image: radial-gradient(ellipse at 50% 0%, rgba(179,38,62,.10), transparent 48%);
-  color: #ffffff;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -20%, rgba(180,190,210,.075), transparent 52%),
+    #0b0d12;
+  color: #f4f5f7;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
-a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
-  outline: 2px solid #e34a66;
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid #e8e9ed;
   outline-offset: 3px;
 }
-::selection { background: #b3263e; color: #ffffff; }
-
-/* Shared futuristic interaction language across every page */
+::selection { background: #e8e9ed; color: #10131a; }
 button, a[href], [role="button"] {
   -webkit-tap-highlight-color: transparent;
-  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease,
-    background-color .22s ease, color .22s ease, filter .22s ease !important;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease, opacity .18s ease;
 }
-button:not(:disabled):not([aria-disabled="true"]):hover,
-a[href]:not([aria-disabled="true"]):hover,
-[role="button"]:not([aria-disabled="true"]):hover {
-  transform: translateY(-3px) scale(1.025) !important;
-  box-shadow: 0 0 0 1px rgba(255,90,120,.38), 0 0 14px rgba(227,74,102,.42),
-    0 8px 24px rgba(179,38,62,.24) !important;
-  border-color: rgba(255,90,120,.72) !important;
+button:not(:disabled):hover, a[href]:hover, [role="button"]:not([aria-disabled="true"]):hover {
+  border-color: rgba(235,238,245,.35);
 }
-button:not(:disabled):not([aria-disabled="true"]):active,
-a[href]:not([aria-disabled="true"]):active,
-[role="button"]:not([aria-disabled="true"]):active {
-  transform: translateY(0) scale(.97) !important;
-  box-shadow: 0 0 0 4px rgba(179,38,62,.18) !important;
-}
-button:disabled, button[aria-disabled="true"] {
-  cursor: not-allowed;
-  filter: saturate(.55);
-}
+button:disabled { cursor: not-allowed; opacity: .55; }
+input, textarea, select { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-  }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
