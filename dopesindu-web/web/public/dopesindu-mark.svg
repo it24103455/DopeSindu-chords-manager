@@ -1,9 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<defs><radialGradient id="bg"><stop stop-color="#45121d"/><stop offset=".7" stop-color="#16080b"/><stop offset="1" stop-color="#000"/></radialGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8b8b8b"/><stop offset=".7" stop-color="#f7f7f7"/><stop offset="1" stop-color="#555"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7"/></filter></defs>
-<rect width="512" height="512" fill="url(#bg)"/>
-<path d="M140 112 L256 282 L372 112 M190 112 L256 212 L322 112 M225 112 L256 160 L287 112" fill="none" stroke="#b3263e" stroke-width="20" opacity=".45" filter="url(#glow)"/>
-<path d="M140 112 L256 282 L372 112 M190 112 L256 212 L322 112" fill="none" stroke="url(#metal)" stroke-width="18" stroke-linejoin="bevel"/>
-<path d="M80 346 H432" stroke="#b3263e" stroke-width="3"/><path d="M80 346 H432" stroke="#b3263e" stroke-width="12" opacity=".35" filter="url(#glow)"/>
-<text x="256" y="323" fill="url(#metal)" font-family="Arial,sans-serif" font-size="52" letter-spacing="15" text-anchor="middle">VIBES</text>
-<text x="256" y="405" fill="url(#metal)" font-family="Arial,sans-serif" font-size="44" letter-spacing="16" text-anchor="middle">MUSIC</text>
+<rect width="512" height="512" rx="52" fill="#0b0d12"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 230c30-58 83-92 164-92s134 34 164 92"/>
+</g>
+<text x="256" y="116" text-anchor="middle" fill="#fff" font-size="46" font-weight="700" font-family="Noto Sans Sinhala, sans-serif">ඩෝප් සිංදු</text>
+<path fill="#fff" d="M256 153c-18 17-42 23-70 23h-38v125h-29c-17 0-30 13-30 30v18c0 17 13 30 30 30h29v38h-29c-17 0-30 13-30 30v18c0 17 13 30 30 30h29v42h-29v36h274v-36h-29v-42h29c17 0 30-13 30-30v-18c0-17-13-30-30-30h-29v-38h29c17 0 30-13 30-30v-18c0-17-13-30-30-30h-29V176h-38c-28 0-52-6-70-23z"/>
+<g fill="none" stroke="#0b0d12" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M237 264v-28c0-10 8-18 18-18s18 8 18 18v28"/>
+<path d="M238 264h35l9 22v102c0 13-10 23-23 23h-7c-13 0-23-10-23-23V286z"/>
+<path d="M234 297h45M237 321h39M240 350h33"/>
+<path d="M284 347h20v46h-20zM284 356h20"/>
+<path d="M245 264h20"/>
+</g>
+<g fill="#0b0d12"><circle cx="78" cy="286" r="7"/><circle cx="434" cy="286" r="7"/><circle cx="78" cy="408" r="7"/><circle cx="434" cy="408" r="7"/></g>
 </svg>
